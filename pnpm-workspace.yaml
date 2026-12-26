@@ -1,0 +1,13 @@
+minimumReleaseAge: 1440
+
+packages:
+  - artifacts/discord-bot
+
+catalog:
+  '@types/node': ^25.3.3
+  tsx: ^4.21.0
+
+autoInstallPeers: false
+
+onlyBuiltDependencies:
+  - sqlite3

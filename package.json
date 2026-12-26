@@ -1,0 +1,13 @@
+{
+  "name": "assistant-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "pnpm --filter @workspace/discord-bot dev",
+    "start": "pnpm --filter @workspace/discord-bot start",
+    "deploy": "pnpm --filter @workspace/discord-bot deploy",
+    "test": "pnpm --filter @workspace/discord-bot test",
+    "typecheck": "pnpm --filter @workspace/discord-bot typecheck"
+  }
+}
